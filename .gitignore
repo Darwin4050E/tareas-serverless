@@ -1,0 +1,9 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+infra/lambda.zip
+frontend/config.js
+node_modules/
+.DS_Store
