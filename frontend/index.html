@@ -320,13 +320,9 @@
     <ul id="lista"></ul>
   </section>
 
-  <script>
-    const CONFIG = {
-      region: "us-east-1",
-      clientId: "5v3glf9c7pcqqtc1h3lvdtqiah",
-      apiUrl: "https://wfuedi2mw8.execute-api.us-east-1.amazonaws.com/",
-    };
+  <script src="config.js"></script>
 
+  <script>
     const $ = (id) => document.getElementById(id);
     let token = sessionStorage.getItem("idToken");
 
